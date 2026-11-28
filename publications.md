@@ -35,6 +35,10 @@ Keane, Pearse A, Lee, Cecilia Sungmin, Lee, Aaron Y, Cheung, Chui Ming Gemmy, Wo
 
 
 ### International Papers
+#### 2027
+1. Jiwon Kim and Yun-Gyung Cheong. Evaluating Side Characters in Context through Pairwise Source-Narrative Matching. EACL 2027. (To appear)
+1. Jiwon Kim, Eunil Park, and Yun-Gyung Cheong. Beyond Artwork Description: LLMs Mediating Visual Access and Curatorial Interpretation for Blind and Low-Vision Museum Visitors. IUI 2027. (To appear)
+   
 #### 2025
 1. Honggu Kim, Taewoo Yoo, and Yun-Gyung Cheong. CoDi: A Director-Actor Framework for Goal-Driven Interactive Story Generation with LLMs. The 21st AAAI Conference on Artificial Intelligence and Interactive Digital Entertainment (AIIDE 2025), November 10-14, 2025, Edmonton, AB, Canada (to appear). 
 1. Jeongyoon Park, Yun-Gyung Cheong, and Byung-Chull Bae. Empowering Players as Story Creators: A Character-Centric Interactive Fiction Generation System. CMN 2025. &nbsp;*[link to PDF](https://tecfa.unige.ch/cmn25/19papers/CMN25_paper_17_Park.pdf)*&nbsp; &nbsp;*[Link to CMN2025 paper list](https://tecfa.unige.ch/cmn25/19papers/)*&nbsp;
